@@ -31,5 +31,16 @@
     "Important": true,
     "Author": "TerrorBhai",
     "Date": 1792713600
+  },
+  {
+    "id": "ariya-v1-2-0-release.md",
+    "Title": "Ariya v1.2.0 Red Moon is Here! 🌙",
+    "Description": "Ariya v1.2.0 Red Moon introduces the Haze Glass design system, a redesigned artist experience, SponsorBlock improvements, more reliable downloads, and a major internal architecture cleanup.",
+    "ImageURL": [
+      "https://6ab968ee57212ca6e1e98063.imgix.net/sandbox/1000394318.png"
+    ],
+    "Important": true,
+    "Author": "TerrorBhai",
+    "Date": 1795305600
   }
 ]
