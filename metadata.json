@@ -53,5 +53,16 @@
     "Important": true,
     "Author": "TerrorBhai",
     "Date": 1792886400
+  },
+  {
+    "id": "ariya-2-0-2-a-new-way-to-experience-music.md",
+    "Title": "Ariya 2.0.2: A New Way to Experience Music",
+    "Description": "A new milestone in Ariya Music's journey. The Android application, official information website, and web player are now successfully launched and available for free.",
+    "ImageURL": [
+      "https://raw.githubusercontent.com/vickyhubhai/Ariya_news/main/content/images/ariya-2-0-2-launch.jpg"
+    ],
+    "Important": true,
+    "Author": "TerrorBhai",
+    "Date": 1798502400
   }
 ]
